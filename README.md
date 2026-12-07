@@ -13,8 +13,8 @@ This repository is a generated mirror of the RSS capture files from the Pi-hoste
 
 ## Latest Sync
 
-- Source slot: `2026-12-06-QPM`
-- Source generated at: `2026-12-07T02:00:00.054353+00:00`
+- Source slot: `2026-12-07-QAM`
+- Source generated at: `2026-12-07T14:00:00.051330+00:00`
 - Feeds: `75`
 
 Do not hand-edit these generated files. Update the Pi feed registry or capture worker, then run the sync.
